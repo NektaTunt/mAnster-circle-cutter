@@ -1,0 +1,181 @@
+body {
+  font-family: sans-serif;
+  text-align: center;
+  background: #15171c;
+  color: #fff;
+  margin: 16px;
+  text-transform: uppercase;
+}
+
+#app {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 150px;
+  margin-top: 24px;
+}
+
+.group {
+  width: 280px;
+}
+
+.small-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px 12px;
+  margin-top: 24px;
+}
+
+.item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.big .item {
+  font-size: 22px;
+}
+
+.circle {
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+}
+
+svg {
+  display: block;
+}
+
+circle {
+  fill: #fff;
+  stroke: #333;
+  stroke-width: 2;
+}
+
+line {
+  stroke: #333;
+  stroke-width: 2;
+}
+
+.circle-wrapper {
+  position: relative;
+  display: inline-block;
+}
+
+.circle {
+  background: none;
+  border: 0;
+  padding: 0;
+}
+
+svg {
+  display: block;
+}
+
+.slice {
+  fill: #fff;
+  stroke: #333;
+  stroke-width: 2;
+  cursor: pointer;
+  transition: fill 0.15s;
+}
+
+.slice:hover {
+  fill: #ccc;
+}
+
+.slice.filled {
+  fill: #000;
+}
+
+.slice.filled:hover {
+  fill: #222;
+}
+
+/* Κουμπί ρυθμίσεων */
+
+.settings {
+  position: absolute;
+  top: -4px;
+  right: -14px;
+  width: 22px;
+  height: 22px;
+  background: #30343d;
+  color: #fff;
+  border: 1px solid #555;
+  border-radius: 50%;
+  font-size: 14px;
+  cursor: pointer;
+  padding: 0;
+  display: grid;
+  place-items: center;
+}
+
+.settings:hover {
+  background: #555;
+}
+
+/* Οριζόντια κουμπιά cuts */
+
+.controls {
+  display: none;
+  position: absolute;
+  bottom: calc(100% + 6px);
+  left: 50%;
+  transform: translateX(-50%);
+  gap: 4px;
+  background: #252830;
+  border: 1px solid #444;
+  border-radius: 8px;
+  padding: 5px;
+  z-index: 10;
+}
+
+.controls.open {
+  display: flex;
+}
+
+.cut-button {
+  width: 21px;
+  height: 21px;
+  border: none;
+  border-radius: 5px;
+  background: #414550;
+  color: #fff;
+  font-size: 12px;
+  font-weight: bold;
+  cursor: pointer;
+  padding: 0;
+}
+
+.cut-button:hover {
+  background: #777;
+}
+
+.cut-button.active {
+  background: #fff;
+  color: #000;
+}
+
+#app {
+  margin-top: 55px;
+}
+
+.small-grid {
+  row-gap: 45px;
+  margin-top: 50px;
+}
+
+.skutendo {
+  grid-column: 1 / -1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 20px;
+  margin-bottom: 30px;
+  --gold: #c9aa71;
+}

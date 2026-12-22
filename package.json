@@ -1,0 +1,30 @@
+{
+  "name": "circle-cutter",
+  "version": "1.0.0",
+  "description": "RPG Character Sheet",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder --win portable"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "electron": "^45.8.2",
+    "electron-builder": "^26.18.0"
+  },
+  "build": {
+    "appId": "com.circlecutter.app",
+    "productName": "Circle Cutter",
+    "asar": true,
+    "artifactName": "CircleCutter.${ext}",
+    "files": [
+      "**/*",
+      "!dist/**/*",
+      "!.git/**/*",
+      "!.env*"
+    ]
+  }
+}
